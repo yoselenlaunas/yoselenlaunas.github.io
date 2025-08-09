@@ -1,0 +1,70 @@
+/* Estilos generales */
+body {
+    
+  background-image: url("images/Escritorio7.jpg"); /* La ruta de tu imagen */
+  background-size: cover; /* La imagen cubrirá todo el fondo sin distorsionarse */
+  background-repeat: no-repeat; /* Evita que la imagen se repita */
+  background-attachment: fixed; /* Mantiene la imagen fija al hacer scroll */
+  background-position: center; /* Centra la imagen */
+  background-color: rgb(219, 163, 191);
+}
+
+
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center; 
+        
+
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 1rem;
+}
+
+/* Estilos de sección */
+section {
+    padding: 2rem;
+    max-width: 960px;
+    margin: auto;
+} 
+/* Estilos para el contenedor principal */
+.presentacion {
+    display: flex; /* Activa Flexbox */
+    align-items: center; /* Alinea verticalmente los elementos al centro */
+    gap: 3rem; /* Crea un espacio entre la imagen y el texto */
+    padding: 2rem; /* Espaciado interno */
+}
+
+/* Estilos para la imagen de perfil */
+.perfil-img img {
+    width: 200px; /* Tamaño de la imagen, puedes ajustarlo */
+    height: 200px;
+    border-radius: 50%; /* Esto crea la forma circular */
+    object-fit: cover; /* Asegura que la imagen se vea bien dentro del círculo */
+    border: 3px solid #ccc; /* Un borde para la imagen */
+}
+
+/* Estilos para el texto */
+.perfil-texto h1 {
+    font-family: 'Playfair Display', serif; /* Ejemplo de fuente similar a la de la imagen */
+    font-size: 3rem;
+    font-weight: normal;
+}
+
+.perfil-texto p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+/* Media Query para dispositivos móviles */
+@media (max-width: 768px) {
+    .presentacion {
+        flex-direction: column; /* Apila la imagen y el texto en columnas */
+        text-align: center; /* Centra el texto */
+    }
+}
